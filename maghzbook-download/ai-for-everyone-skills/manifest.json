@@ -1,7 +1,7 @@
 {
   "schema": "maghzbook.distribution",
   "version": 1,
-  "generatedAt": "2026-11-16T20:09:24+00:00",
+  "generatedAt": "2026-11-23T15:24:00+00:00",
   "slug": "ai-for-everyone-skills",
   "book": "من الصفر إلى الاحتراف",
   "chapters": 34,
@@ -14,8 +14,8 @@
     },
     {
       "path": "manifest.json",
-      "bytes": 578,
-      "sha256": "ee1764c1c2a58e2a719ccaded8a3caec5926a30d0040d5029b51d509b84d864b"
+      "bytes": 730,
+      "sha256": "dae78924400b6f55fc6301d5c1559367baff225b08fc35fca330928ea1f66028"
     },
     {
       "path": "README.md",
