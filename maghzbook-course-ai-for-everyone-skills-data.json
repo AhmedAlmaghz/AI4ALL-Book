@@ -2,7 +2,7 @@
   "maghzbook": {
     "schema": "maghzbook.blueprint",
     "version": 1,
-    "exportedAt": "2026-12-07T15:04:54.254Z",
+    "exportedAt": "2026-12-08T14:30:17.905Z",
     "generator": "MaghzBook Admin"
   },
   "kind": "course",
@@ -410,7 +410,7 @@
               {
                 "languageCode": "ar",
                 "title": "ساعتان تعودان إليك",
-                "body": "https://raw.githubusercontent.com/AhmedAlmaghz/MBAssets/main/books/ai-for-everyone-skills/ch-16-ch16.ar.md#sha256=63374e53ab3c685e"
+                "body": "https://raw.githubusercontent.com/AhmedAlmaghz/MBAssets/main/books/ai-for-everyone-skills/ch-16-ch16.ar.md#sha256=1f6d16d009262daa"
               },
               {
                 "languageCode": "en",
